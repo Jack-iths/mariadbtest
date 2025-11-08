@@ -1,0 +1,6 @@
+# Ignore user secrets and config files containing sensitive info
+appsettings.json
+appsettings.*.json
+secrets.json
+.env
+
